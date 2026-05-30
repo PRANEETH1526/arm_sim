@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>arm_sim</name>
+  <version>0.1.0</version>
+  <description>6-DOF Arm Simulator with GUI Control</description>
+  <maintainer email="praneeth@todo.todo">praneeth</maintainer>
+  <license>Apache-2.0</license>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>xacro</depend>
+  <depend>rviz2</depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
